@@ -1,4 +1,4 @@
-const words=["Operations & Administrative Professional","HRPA Member · Pursuing CHRP","Process Improver · Detail Lover","Based in Toronto, Ontario"];
+const words=["Operations & Administrative Associate","Client Asset Transfers · Compliance Checks","Process Improver · Detail Lover","Based in the Greater Toronto Area"];
 let w=0,c=0,del=false;const t=document.getElementById('type');
 (function tick(){const s=words[w];t.textContent=s.slice(0,c);
  if(!del&&c++===s.length){del=true;return setTimeout(tick,1500)}
